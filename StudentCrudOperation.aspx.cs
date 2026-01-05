@@ -89,7 +89,7 @@ namespace StudentCRUD
 
         protected void GridViewStd_RowUpdating(object sender, GridViewUpdateEventArgs e)
         {
-            e.Cancel = true;
+            //e.Cancel = true;
             
         }
     }
